@@ -1,0 +1,15 @@
+{
+    "cmake.sourceDirectory": "/workdir/zephyrproject/zephyr",
+    "files.associations": {
+        "common.h": "c",
+        "sd_writer.h": "c",
+        "string.h": "c",
+        "log.h": "c",
+        "counter.h": "c",
+        "sch16t.h": "c",
+        "sch16t_reg.h": "c",
+        "sch16t_sensor.h": "c",
+        "device.h": "c",
+        "timeutil.h": "c"
+    }
+}
